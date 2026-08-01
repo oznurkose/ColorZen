@@ -9,6 +9,8 @@
 /* Begin PBXBuildFile section */
 		01B77D57301DEB7E00AB7C3E /* ColorZenApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 01B77D56301DEB7E00AB7C3E /* ColorZenApp.swift */; };
 		01B77D59301DEB7E00AB7C3E /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 01B77D58301DEB7E00AB7C3E /* ContentView.swift */; };
+		01B77D71301DEB7F00AB7C3E /* ColorFamily.swift in Sources */ = {isa = PBXBuildFile; fileRef = 01B77D70301DEB7F00AB7C3E /* ColorFamily.swift */; };
+		01B77D73301DEB7F00AB7C3E /* ShadesView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 01B77D72301DEB7F00AB7C3E /* ShadesView.swift */; };
 		01B77D5B301DEB7F00AB7C3E /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 01B77D5A301DEB7F00AB7C3E /* Assets.xcassets */; };
 		01B77D5E301DEB7F00AB7C3E /* Preview Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 01B77D5D301DEB7F00AB7C3E /* Preview Assets.xcassets */; };
 /* End PBXBuildFile section */
@@ -17,6 +19,8 @@
 		01B77D53301DEB7E00AB7C3E /* ColorZen.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = ColorZen.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		01B77D56301DEB7E00AB7C3E /* ColorZenApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ColorZenApp.swift; sourceTree = "<group>"; };
 		01B77D58301DEB7E00AB7C3E /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		01B77D70301DEB7F00AB7C3E /* ColorFamily.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ColorFamily.swift; sourceTree = "<group>"; };
+		01B77D72301DEB7F00AB7C3E /* ShadesView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ShadesView.swift; sourceTree = "<group>"; };
 		01B77D5A301DEB7F00AB7C3E /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
 		01B77D5D301DEB7F00AB7C3E /* Preview Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = "Preview Assets.xcassets"; sourceTree = "<group>"; };
 /* End PBXFileReference section */
@@ -53,6 +57,8 @@
 			children = (
 				01B77D56301DEB7E00AB7C3E /* ColorZenApp.swift */,
 				01B77D58301DEB7E00AB7C3E /* ContentView.swift */,
+				01B77D70301DEB7F00AB7C3E /* ColorFamily.swift */,
+				01B77D72301DEB7F00AB7C3E /* ShadesView.swift */,
 				01B77D5A301DEB7F00AB7C3E /* Assets.xcassets */,
 				01B77D5C301DEB7F00AB7C3E /* Preview Content */,
 			);
@@ -139,6 +145,8 @@
 			files = (
 				01B77D59301DEB7E00AB7C3E /* ContentView.swift in Sources */,
 				01B77D57301DEB7E00AB7C3E /* ColorZenApp.swift in Sources */,
+				01B77D71301DEB7F00AB7C3E /* ColorFamily.swift in Sources */,
+				01B77D73301DEB7F00AB7C3E /* ShadesView.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
